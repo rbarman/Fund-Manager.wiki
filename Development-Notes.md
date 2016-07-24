@@ -1,5 +1,9 @@
 **Firebase**
 
+Currently using v2, will need to eventually migrate to v3. 
+
+
+
 To properly insert objects in the Firebase console
 
 
@@ -8,6 +12,9 @@ To properly insert objects in the Firebase console
 2. ```var trackedStocksRef = ref.child('trackedStocks')```
 
 3. ```trackedStocksRef.push({'symbol' : 'GOOG'})```
+
+Remove child by ```trackedStocksRef.child(<key>).remove();```
+
 
 
 Current implementation is using CDN. 
